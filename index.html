@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programming Knowledge Portal</title>
+<style>
+/* GLOBAL */
+body {
+margin:0;
+font-family: 'Poppins', sans-serif;
+background: linear-gradient(135deg,#1e3c72,#2a5298);
+color:white;
+}
+/* HEADER */
+header {
+text-align:center;
+padding:20px;
+font-size:30px;
+font-weight:bold;
+background: rgba(0,0,0,0.4);
+}
+/* NAVBAR */
+nav {
+text-align:center;
+padding:10px;
+}
+nav button {
+margin:8px;
+padding:10px 18px;
+border:none;
+border-radius:20px;
+background:#00c6ff;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+nav button:hover {
+background:#0072ff;
+}
+
+/* SECTION */
+.section {
+display:none;
+padding:20px;
+}
+.active {
+display:block;
+}
+/* CARD DESIGN */
+.card {
+background: rgba(255,255,255,0.1);
+backdrop-filter: blur(10px);
+padding:20px;
+margin:20px auto;
+max-width:900px;
+border-radius:15px;
+box-shadow:0 8px 25px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+.card:hover {
+transform:scale(1.02);
+}
+/* TITLES */
+h2 {
+color:#00eaff;
+}
+h3 {
+color:#ffd700;
+}
+/* VIDEO */
+iframe {
+width:100%;
+height:300px;
+border-radius:10px;
+}
+/* QUIZ */
+button.submit {
+background:#28a745;
+padding:10px 20px;
+border:none;
+
+border-radius:5px;
+color:white;
+cursor:pointer;
+}
+/* FOOTER */
+footer {
+text-align:center;
+padding:10px;
+background:rgba(0,0,0,0.4);
+}
+</style>
+</head>
+<body>
+<header> Programming Knowledge Portal</header>
+<nav>
+<button onclick="show('home')">Home</button>
+<button onclick="show('languages')">Languages</button>
+<button onclick="show('quiz')">Quiz</button>
+<button onclick="show('about')">About</button>
+</nav>
+<!-- HOME -->
+<div id="home" class="section active">
+<div class="card">
+<h2>Introduction to Programming</h2>
+<p>
+Programming languages are structured systems used to communicate instructions to
+computers.
+They enable developers to build software, websites, mobile applications, games, and artificial
+intelligence systems.
+A programming language is a formal, engineered language composed of a set of rules and
+syntax used to communicate precise instructions to a computer to perform specific tasks. These
+languages serve as a bridge between human logic and machine execution, allowing developers
+to create software, websites, and systems.Types of Programming Languages (by Abstraction
+Level)Programming languages are generally classified into different levels based on how close
+they are to the computer's hardware:Low-Level Languages: These are very close to machine
+code and provide minimal abstraction.Machine Language: The most fundamental level,
+consisting of binary digits (0s and 1s) that the computer's processor directly reads and
+interprets. It is difficult for humans to read and write.Assembly Language: Uses symbolic
+
+instructions (mnemonics like ADD, MOV) that are slightly more human-readable than machine
+code. An assembler program translates assembly code into machine code.High-Level
+Languages: These are designed to be more human-readable and portable across different types
+of computers, abstracting away low-level hardware details. Examples include Python, Java, and
+C++. They use a compiler or interpreter to translate code into machine-executable
+instructions.Key ConceptsMany core ideas are common across most programming
+languages:Syntax: The specific set of rules (like grammar in human language) for writing code
+in a particular language.Variables: Named storage locations that hold data which can be
+changed during a program's execution.Data Types: Define the type of data a variable can hold,
+such as integers, floating-point numbers, characters, or booleans.Control Statements:
+Language features, such as if-else conditions and loops, that manage the flow of a program's
+execution.Functions/Procedures: Reusable blocks of code that perform a specific task.Popular
+Programming Languages and Their UsesDifferent languages are suited for different
+purposes:Python: Known for its simplicity and readability, it is widely used in data science,
+machine learning, and web development.JavaScript: An essential scripting language for web
+development, enabling interactive websites and used for both client-side and server-side
+programming with environments like Node.js.Java: A platform-independent, object-oriented
+language popular for enterprise-level applications and Android development.C++: A
+high-performance language that offers low-level memory control, often used for system
+programming, game development with the Unity engine, and operating systems.SQL: A
+domain-specific language used for managing and manipulating data in relational
+databases.How Programming WorksThe general process of programming involves several key
+steps:Problem definition: Clearly outline the goal or problem to be solved.Algorithm design:
+Develop a step-by-step procedure (algorithm) for solving the problem.Coding: Translate the
+algorithm into source code using a chosen programming language's syntax, often in an
+Integrated Development Environment (IDE) like Microsoft's Visual Studio Code.Translation: The
+source code is converted into machine code via a compiler (translates the whole program at
+once) or an interpreter (translates and executes line by line at runtime).Testing and debugging:
+Running the program to find and fix errors (bugs).Deployment: Making the finished program
+available for use.
+</p>
+<p>
+Each programming language is designed with specific goals — some focus on performance
+(like C, C++),
+others on simplicity (like Python), and some on web interactivity (like JavaScript).
+Programming languages are formal sets of instructions used to communicate with computers
+and create software, applications, or systems. They bridge the gap between human logic and
+the machine's binary language of 1s and 0s.Types of Programming LanguagesLanguages are
+typically classified by their level of "abstraction"—how close they are to human language versus
+computer hardware.Low-Level Languages: Close to the hardware, making them highly efficient
+but difficult for humans to read.Machine Language: The only language a computer understands
+directly, consisting entirely of binary (0s and 1s).Assembly Language: Uses symbolic
+mnemonics (like ADD or MOV) instead of binary, making it slightly more readable but still
+
+machine-specific.High-Level Languages: Use English-like statements and are easier for
+humans to write, debug, and maintain. They are portable across different types of computers.
+Examples include Python, Java, and C++.Core Programming ConceptsMost languages share
+fundamental building blocks:Syntax: The specific rules and "grammar" for writing
+code.Variables: Named storage spaces for data that can change.Data Types: Definitions for
+what kind of data (integers, text, etc.) a program can handle.Control Structures: Logic that
+directs the flow of a program, such as "if" statements (conditionals) and loops.How Computers
+Run Your CodeSince computers only understand binary, high-level code must be
+translated:Compilers: Translate the entire program into machine code all at once before it runs
+(e.g., C, C++).Interpreters: Translate and execute the code line-by-line while it is running (e.g.,
+Python, JavaScript).Popular Languages and Their UsesLanguageBest ForHighlightsPythonData
+Science, AI, Web DevVery beginner-friendly with a simple, readable syntax.JavaScriptWeb
+DevelopmentThe "king" of the web, making websites interactive.JavaEnterprise & Android
+AppsKnown for stability and the ability to "run anywhere".C++Games, Systems,
+PerformanceOffers high speed and deep control over computer resources.SQLDatabasesA
+specialized language for managing and querying data.
+</p>
+<h3>Why Learn Programming?</h3>
+<ul>
+<li>Build real-world applications</li>
+<li>Develop problem-solving skills</li>
+<li>High career opportunities</li>
+<li>Work in AI, Web, Cybersecurity, and more</li>
+<li>Why Learn ProgrammingHigh Income and Demand: Programming offers above-average
+salaries and excellent job security across many industries.Problem-Solving & Logic: It trains the
+brain to break down complex issues into smaller, manageable parts, enhancing critical
+thinking.Flexibility & Remote Work: Many coding roles allow remote work, offering a good
+work-life balance.Automation & Efficiency: Coding allows you to automate repetitive tasks,
+freeing up time for higher-level work.Creativity and Entrepreneurship: You can build apps,
+websites, or games from scratch, bringing ideas to life without a large team.Advantages of
+ProgrammingHigh Marketability: Programming skills make you highly attractive to employers in
+tech and beyond.Versatility: Skills are transferable across various fields like data science, AI,
+finance, and marketing.Remote Work Potential: Flexibility to work from anywhere, improving
+work-life balance.Continuous Learning: Keeps your brain sharp by teaching you how to learn
+new technologies quickly.Disadvantages of ProgrammingSteep Learning Curve: Learning the
+fundamental concepts and syntax of a language can be challenging.Constant Evolution:
+Technology moves fast, requiring developers to keep learning new languages and frameworks
+continuously.High Mental Strain: Debugging and troubleshooting can lead to frustration and high
+stress.Sedentary Lifestyle: Long hours at a computer can lead to physical health issues.</li>
+</ul>
+</div>
+</div>
+
+<!-- LANGUAGES -->
+<div id="languages" class="section">
+<div class="card">
+<h2>?? Python</h2>
+<p>
+Python is a high-level, interpreted programming language known for its simplicity and
+readability.
+It supports multiple programming paradigms such as procedural, object-oriented, and functional
+programming.
+Python is a high-level, interpreted programming language widely used for web development,
+data analysis, artificial intelligence, and automation. Its design focuses on code readability, often
+described as "reading almost like English," which makes it a top choice for both beginners and
+professionals.Key FeaturesSimple Syntax: Uses indentation to define code blocks instead of
+curly brackets, resulting in clean and uncluttered code.Versatile Paradigms: Supports
+object-oriented, procedural, and functional programming styles.Massive Ecosystem: Offers an
+extensive standard library and over 400,000 third-party packages via the Python Package Index
+(PyPI) for specialized tasks like machine learning (TensorFlow) or web backends
+(Django).Interpreted Nature: Code is executed line-by-line, which allows for fast prototyping and
+easier debugging.Common Use CasesData Science & AI: Analyzing large datasets and building
+machine learning models.Web Development: Creating the server-side logic of websites using
+frameworks like Flask.Automation: Writing scripts to handle repetitive tasks, such as file
+management or web scraping.Software Prototyping: Quickly building functional versions of
+software before moving to lower-level languages for production.
+</p>
+<h3>Features</h3>
+<ul>
+<li>Easy syntax</li>
+<li>Dynamic typing</li>
+<li>Huge libraries (AI, ML, Web)</li>
+</ul>
+<h3>Applications</h3>
+<ul>
+<li>Artificial Intelligence</li>
+<li>Data Science</li>
+<li>Automation</li>
+</ul>
+<iframe src="https://www.youtube.com/embed/rfscVS0vtbw"></iframe>
+</div>
+<div class="card">
+
+<h2>? Java</h2>
+<p>
+Java is an object-oriented, platform-independent programming language designed for portability
+and scalability.
+It follows the principle "Write Once, Run Anywhere".
+Java refers to one of the world's most popular object-oriented programming languages and the
+most populous island in the world, located in Indonesia.1. Java Programming LanguageFirst
+released by Sun Microsystems in 1995 and now owned by Oracle, Java is a high-level,
+class-based language designed to have as few implementation dependencies as possible.Key
+Philosophy: It follows the "Write Once, Run Anywhere" (WORA) principle. Code is compiled into
+an intermediate form called bytecode, which runs on any device equipped with a Java Virtual
+Machine (JVM).Current Version: JDK 26 is the latest release (as of March 2026), while JDK 25
+is the latest Long-Term Support (LTS) version.Common Uses:Enterprise Software: Used by
+companies like Amazon and Netflix for robust backend systems.Mobile Apps: The primary
+language for Android application development.AI and Cloud: Increasingly used for AI workloads
+and cloud-native innovation.Editions:Java SE (Standard Edition): Core functionality for desktop
+and server apps.Java EE (Enterprise Edition): Now often referred to as Jakarta EE, used for
+large-scale distributed systems.Java ME (Micro Edition): For resource-constrained devices like
+IoT sensors.2. Java Island, IndonesiaJava is the economic and political heart of Indonesia,
+home to over 56% of the country's population.Geography: It is the world's 13th largest island,
+formed almost entirely by volcanic activity, with 35 active volcanoes including Mount Merapi.Key
+Cities: It hosts Jakarta (the capital of Indonesia), Surabaya, and Bandung.Culture & History: It
+was the centre of powerful Hindu-Buddhist and Islamic empires. It contains four UNESCO World
+Heritage sites, including the Borobudur Temple.Coffee Connection: The island was the first
+place coffee was grown in Indonesia, leading to "java" becoming a common slang term for
+coffee.Would you like to see a code example in Java, or are you looking for travel information
+for the island?
+</p>
+<h3>Features</h3>
+<ul>
+<li>Platform independent (JVM)</li>
+<li>Secure and robust</li>
+<li>Multithreading support</li>
+</ul>
+<iframe src="https://www.youtube.com/embed/grEKMHGYyns"></iframe>
+</div>
+<div class="card">
+<h2>?? JavaScript</h2>
+<p>
+JavaScript is a scripting language used to create dynamic and interactive web pages.
+It runs directly in the browser and is essential for front-end development.
+
+JavaScript (JS) is a high-level, interpreted programming language that serves as one of the
+three core technologies of the World Wide Web, alongside HTML and CSS. While originally
+created by Brendan Eich in 1995 to make web pages "alive" with interactive features like
+animations and form validation, it has since evolved into a versatile language used for full-stack
+development, mobile apps, and even game development.Core Concepts & FeaturesWeb
+Integration: JavaScript is the "behavior" layer of the web. While HTML defines structure and
+CSS defines style, JS allows pages to respond to user actions like clicks or mouse
+hovers.Runtime Environments: It primarily runs in web browsers (client-side), but runtimes like
+Node.js allow it to run on servers (server-side) to manage databases and APIs.Multi-Paradigm:
+JS supports multiple programming styles, including object-oriented, functional, and imperative
+programming.Dynamic & Weakly Typed: Variables in JS can hold any data type at runtime
+without being explicitly defined, though this flexibility can sometimes lead to bugs.Common Use
+CasesDynamic Web Content: Updating text, images, or maps without reloading the entire
+page.Mobile & Desktop Apps: Using frameworks like React Native for mobile or Electron for
+desktop software.Server-Side Logic: Building scalable backend systems using Node.js.Game
+Development: Creating browser-based 2D and 3D games with libraries like Phaser.Learning
+ResourcesIf you're looking to start coding, these platforms offer comprehensive guides:MDN
+Web Docs: The authoritative reference for JavaScript developers.W3Schools JavaScript
+Tutorial: A beginner-friendly, example-heavy guide with an interactive editor.JavaScript.info: A
+modern tutorial covering everything from basics to advanced OOP.Eloquent JavaScript: A
+popular free digital book that dives deep into the language and its structure.
+</p>
+<h3>Features</h3>
+<ul>
+<li>Event-driven</li>
+<li>Asynchronous programming</li>
+<li>DOM manipulation</li>
+</ul>
+<iframe src="https://www.youtube.com/embed/hBh_CC5y8-s"></iframe>
+</div>
+<div class="card">
+<h2>?? C Language</h2>
+<p>
+C is a powerful procedural programming language used in system programming and embedded
+systems.
+It provides low-level memory access using pointers.
+"C" most commonly refers to the C programming language, a foundational, general-purpose
+language created by Dennis Ritchie at Bell Labs in 1972. It is widely used for developing
+operating systems (like Unix, Windows, and Linux), embedded systems, and high-performance
+software due to its efficiency and low-level memory access.Key Meanings of "C"Programming
+Language: A procedural language often called the "mother of all languages" because its syntax
+
+inspired C++, Java, Python, and JavaScript.Alphabetic Letter: The third letter and second
+consonant of the English alphabet.Spreadsheets: In programs like Microsoft Excel, "C"
+represents the third column.Music: A musical note and key, such as a C key
+trumpet.Mathematics & Science:The symbol for Carbon on the periodic table.The symbol for
+Coulomb, the unit of electric charge.The Roman numeral for 100.In physics, lowercase \(c\)
+represents the speed of light.Medical: Short for a C-section (Caesarean section).Popular
+ReferencesThe C Programming Language (Book): Also known as K&R, this authoritative guide
+by Kernighan and Ritchie served as the language's original de facto standard.Sundar C.: A
+well-known Indian film director and producer recently in the news as a political candidate in
+Tamil Nadu.
+</p>
+<h3>Features</h3>
+<ul>
+<li>Fast execution</li>
+<li>Memory control</li>
+<li>Portable</li>
+</ul>
+<iframe src="https://www.youtube.com/embed/KJgsSFOSQv0"></iframe>
+</div>
+<div class="card">
+<h2>?? C++</h2>
+<p>
+C++ is an extension of C that supports object-oriented programming and high-performance
+applications
+such as game engines and operating systems.
+C++ is a high-performance, general-purpose programming language developed by Bjarne
+Stroustrup at Bell Labs starting in 1979. Originally called "C with Classes," it was designed as
+an extension of the C language to add object-oriented features while maintaining low-level
+hardware access.Key CharacteristicsMulti-Paradigm: It supports procedural, object-oriented,
+functional, and generic programming.Performance: Known for fast execution speeds and
+efficient memory management, making it a standard for resource-constrained and
+performance-critical systems.Manual Control: Unlike languages like Python or Java, C++ allows
+(and often requires) manual memory management via new and delete.Standardization: The
+language is maintained by the ISO; the latest standard is C++23, with C++26 currently in
+development.Common Use CasesC++ is the backbone of many modern technologies,
+including:Game Development: Powering major engines (like Unreal Engine) and high-fidelity
+games.Operating Systems: Significant portions of Windows, macOS, and iOS are written in
+C++.Systems Infrastructure: Used for web browsers (Chrome), databases, and
+telecommunications.High-Frequency Trading (HFT): Preferred in finance for its lightning-fast
+execution.Simple Example: "Hello World"A basic C++ program requires including a header for
+
+input/output and a main function as the entry point.cpp#include <iostream> // Header for
+input/output
+int main() {
+std::cout << "Hello, World!" << std::endl;
+return 0; // Signals successful completion
+}
+Use code with caution.Learning ResourcesIf you're looking to get started, these platforms offer
+highly-rated tutorials:LearnCPP.com: Widely regarded as one of the best free resources for
+in-depth C++ education.W3Schools: Great for a quick, interactive introduction to
+syntax.GeeksforGeeks: Provides comprehensive guides on specific data structures and
+algorithms.Microsoft Learn: Excellent for those using Visual Studio or Windows-specific
+development.
+</p>
+<h3>Features</h3>
+<ul>
+<li>OOP support</li>
+<li>High performance</li>
+<li>STL library</li>
+</ul>
+<iframe src="https://www.youtube.com/embed/vLnPwxZdW4Y"></iframe>
+</div>
+</div>
+<!-- QUIZ -->
+<div id="quiz" class="section">
+<div class="card">
+<h2>Programming Quiz</h2>
+<p>1. Python is?</p>
+<input type="radio" name="q1" value="correct"> High-level<br>
+<input type="radio" name="q1" value="wrong"> Low-level<br>
+<p>2. Java is platform independent?</p>
+<input type="radio" name="q2" value="correct"> Yes<br>
+<input type="radio" name="q2" value="wrong"> No<br>
+<p>3. JavaScript runs in browser?</p>
+<input type="radio" name="q3" value="correct"> Yes<br>
+<input type="radio" name="q3" value="wrong"> No<br>
+
+<p>4. C supports pointers?</p>
+<input type="radio" name="q4" value="correct"> Yes<br>
+<input type="radio" name="q4" value="wrong"> No<br>
+<p>5. C++ supports OOP?</p>
+<input type="radio" name="q5" value="correct"> Yes<br>
+<input type="radio" name="q5" value="wrong"> No<br>
+<div class="quiz-container">
+<h2>Programming Quiz (50 Questions)</h2>
+<form id="quizForm">
+<!-- Python -->
+<h3>Python</h3>
+<p>1. Python is a?</p>
+<input type="radio" name="q1" value="a"> High-level<br>
+<input type="radio" name="q1" value="b"> Low-level<br>
+<p>2. Who developed Python?</p>
+<input type="radio" name="q2" value="a"> Guido van Rossum<br>
+<input type="radio" name="q2" value="b"> Dennis Ritchie<br>
+<p>3. Keyword to define function?</p>
+<input type="radio" name="q3" value="a"> def<br>
+<input type="radio" name="q3" value="b"> func<br>
+<p>4. Python is ____ typed?</p>
+<input type="radio" name="q4" value="a"> Dynamic<br>
+<input type="radio" name="q4" value="b"> Static<br>
+<p>5. Immutable data type?</p>
+<input type="radio" name="q5" value="a"> Tuple<br>
+<input type="radio" name="q5" value="b"> List<br>
+<p>6. Comment symbol?</p>
+<input type="radio" name="q6" value="a"> #<br>
+<input type="radio" name="q6" value="b"> //<br>
+<p>7. Output function?</p>
+<input type="radio" name="q7" value="a"> print()<br>
+<input type="radio" name="q7" value="b"> echo()<br>
+
+<p>8. Data analysis library?</p>
+<input type="radio" name="q8" value="a"> Pandas<br>
+<input type="radio" name="q8" value="b"> React<br>
+<p>9. Python supports OOP?</p>
+<input type="radio" name="q9" value="a"> Yes<br>
+<input type="radio" name="q9" value="b"> No<br>
+<p>10. File extension?</p>
+<input type="radio" name="q10" value="a"> .py<br>
+<input type="radio" name="q10" value="b"> .java<br>
+
+<!-- Java -->
+<h3>Java</h3>
+<p>11. Java is ____ oriented?</p>
+<input type="radio" name="q11" value="a"> Object<br>
+<input type="radio" name="q11" value="b"> Machine<br>
+<p>12. Runs on?</p>
+<input type="radio" name="q12" value="a"> JVM<br>
+<input type="radio" name="q12" value="b"> BIOS<br>
+<p>13. Principle?</p>
+<input type="radio" name="q13" value="a"> WORA<br>
+<input type="radio" name="q13" value="b"> FIFO<br>
+<p>14. Developer?</p>
+<input type="radio" name="q14" value="a"> James Gosling<br>
+<input type="radio" name="q14" value="b"> Elon Musk<br>
+<p>15. Platform independent?</p>
+<input type="radio" name="q15" value="a"> Yes<br>
+<input type="radio" name="q15" value="b"> No<br>
+<p>16. Inheritance keyword?</p>
+<input type="radio" name="q16" value="a"> extends<br>
+<input type="radio" name="q16" value="b"> include<br>
+<p>17. Typing?</p>
+<input type="radio" name="q17" value="a"> Static<br>
+<input type="radio" name="q17" value="b"> Dynamic<br>
+
+<p>18. Main method?</p>
+<input type="radio" name="q18" value="a"> public static void main<br>
+<input type="radio" name="q18" value="b"> main()<br>
+<p>19. Multithreading?</p>
+<input type="radio" name="q19" value="a"> Yes<br>
+<input type="radio" name="q19" value="b"> No<br>
+<p>20. File extension?</p>
+<input type="radio" name="q20" value="a"> .java<br>
+<input type="radio" name="q20" value="b"> .py<br>
+
+<!-- JavaScript -->
+<h3>JavaScript</h3>
+<p>21. Used for?</p>
+<input type="radio" name="q21" value="a"> Web<br>
+<input type="radio" name="q21" value="b"> Hardware<br>
+<p>22. Runs in?</p>
+<input type="radio" name="q22" value="a"> Browser<br>
+<input type="radio" name="q22" value="b"> CPU<br>
+<p>23. Variable keyword?</p>
+<input type="radio" name="q23" value="a"> let<br>
+<input type="radio" name="q23" value="b"> int<br>
+<p>24. Typing?</p>
+<input type="radio" name="q24" value="a"> Dynamic<br>
+<input type="radio" name="q24" value="b"> Static<br>
+<p>25. DOM means?</p>
+<input type="radio" name="q25" value="a"> Document Object Model<br>
+<input type="radio" name="q25" value="b"> Data Object Model<br>
+<p>26. Output?</p>
+<input type="radio" name="q26" value="a"> console.log()<br>
+<input type="radio" name="q26" value="b"> print()<br>
+<p>27. Async support?</p>
+<input type="radio" name="q27" value="a"> Yes<br>
+<input type="radio" name="q27" value="b"> No<br>
+
+<p>28. Comment symbol?</p>
+<input type="radio" name="q28" value="a"> //<br>
+<input type="radio" name="q28" value="b"> #<br>
+<p>29. Server runtime?</p>
+<input type="radio" name="q29" value="a"> Node.js<br>
+<input type="radio" name="q29" value="b"> Django<br>
+<p>30. JS is?</p>
+<input type="radio" name="q30" value="a"> Interpreted<br>
+<input type="radio" name="q30" value="b"> Compiled<br>
+
+<!-- C -->
+<h3>C Language</h3>
+<p>31. C is?</p>
+<input type="radio" name="q31" value="a"> Procedural<br>
+<input type="radio" name="q31" value="b"> OOP<br>
+<p>32. Developer?</p>
+<input type="radio" name="q32" value="a"> Dennis Ritchie<br>
+<input type="radio" name="q32" value="b"> Bill Gates<br>
+<p>33. Supports pointers?</p>
+<input type="radio" name="q33" value="a"> Yes<br>
+<input type="radio" name="q33" value="b"> No<br>
+<p>34. Header file?</p>
+<input type="radio" name="q34" value="a"> stdio.h<br>
+<input type="radio" name="q34" value="b"> math.js<br>
+<p>35. Entry point?</p>
+<input type="radio" name="q35" value="a"> main()<br>
+<input type="radio" name="q35" value="b"> start()<br>
+<p>36. Level?</p>
+<input type="radio" name="q36" value="a"> Mid-level<br>
+<input type="radio" name="q36" value="b"> High-only<br>
+<p>37. Extension?</p>
+<input type="radio" name="q37" value="a"> .c<br>
+<input type="radio" name="q37" value="b"> .cpp<br>
+
+<p>38. Comment?</p>
+<input type="radio" name="q38" value="a"> //<br>
+<input type="radio" name="q38" value="b"> --<br>
+<p>39. Address operator?</p>
+<input type="radio" name="q39" value="a"> &<br>
+<input type="radio" name="q39" value="b"> %<br>
+<p>40. C is?</p>
+<input type="radio" name="q40" value="a"> Compiled<br>
+<input type="radio" name="q40" value="b"> Interpreted<br>
+
+<!-- C++ -->
+<h3>C++</h3>
+<p>41. Supports?</p>
+<input type="radio" name="q41" value="a"> OOP<br>
+<input type="radio" name="q41" value="b"> Only procedural<br>
+<p>42. Developer?</p>
+<input type="radio" name="q42" value="a"> Bjarne Stroustrup<br>
+<input type="radio" name="q42" value="b"> Steve Jobs<br>
+<p>43. Class keyword?</p>
+<input type="radio" name="q43" value="a"> class<br>
+<input type="radio" name="q43" value="b"> struct<br>
+<p>44. Inheritance?</p>
+<input type="radio" name="q44" value="a"> Yes<br>
+<input type="radio" name="q44" value="b"> No<br>
+<p>45. STL?</p>
+<input type="radio" name="q45" value="a"> Standard Template Library<br>
+<input type="radio" name="q45" value="b"> System Template Library<br>
+<p>46. Allocation?</p>
+<input type="radio" name="q46" value="a"> new<br>
+<input type="radio" name="q46" value="b"> malloc only<br>
+<p>47. Deallocation?</p>
+<input type="radio" name="q47" value="a"> delete<br>
+<input type="radio" name="q47" value="b"> free only<br>
+
+<p>48. Based on?</p>
+<input type="radio" name="q48" value="a"> C<br>
+<input type="radio" name="q48" value="b"> Java<br>
+<p>49. Polymorphism?</p>
+<input type="radio" name="q49" value="a"> Yes<br>
+<input type="radio" name="q49" value="b"> No<br>
+<p>50. Extension?</p>
+<input type="radio" name="q50" value="a"> .cpp<br>
+<input type="radio" name="q50" value="b"> .c<br>
+<br>
+<button type="button" onclick="submitQuiz()">Submit</button>
+<p id="result"></p>
+</form>
+</div>
+<script>
+function submitQuiz(){
+let answers = {
+q1:"a",q2:"a",q3:"a",q4:"a",q5:"a",q6:"a",q7:"a",q8:"a",q9:"a",q10:"a",
+q11:"a",q12:"a",q13:"a",q14:"a",q15:"a",q16:"a",q17:"a",q18:"a",q19:"a",q20:"a",
+q21:"a",q22:"a",q23:"a",q24:"a",q25:"a",q26:"a",q27:"a",q28:"a",q29:"a",q30:"a",
+q31:"a",q32:"a",q33:"a",q34:"a",q35:"a",q36:"a",q37:"a",q38:"a",q39:"a",q40:"a",
+q41:"a",q42:"a",q43:"a",q44:"a",q45:"a",q46:"a",q47:"a",q48:"a",q49:"a",q50:"a"
+};
+let score=0;
+for(let key in answers){
+let selected = document.querySelector(`input[name=${key}]:checked`);
+if(selected && selected.value === answers[key]){
+score++;
+}
+}
+document.getElementById("result").innerHTML = "Your Score: "+score+"/50";
+}
+</script>
+<br>
+<button class="submit" onclick="checkQuiz()">Submit</button>
+
+<p id="result"></p>
+</div>
+</div>
+<!-- ABOUT -->
+<div id="about" class="section">
+<div class="card">
+<h2>About Developer</h2>
+<p><b>Name:</b> Mudavath Sriram Nayak</p>
+<p><b>Course:</b> B.Tech CSE</p>
+<p><b>College:</b> KSRM College of Engineering,KADAPA</p>
+<p><b>Status:</b> 2nd Year Student</p>
+<p><b>Place:</b> ANANTHAPURAMU</p>
+<p><b>Teacher:</b> K.Lokeshwar Reddy sir (Working as proffessor in KSRM College Of
+Engineering)</p>
+</div>
+</div>
+<footer>© 2026 Programming Portal</footer>
+<script>
+function show(id){
+document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+}
+function checkQuiz(){
+let score=0;
+let answers=document.querySelectorAll('input[type=radio]:checked');
+answers.forEach(a=>{
+if(a.value==="correct") score++;
+});
+document.getElementById("result").innerHTML="Score: "+score+"/5";
+}
+</script>
+</body>
+</html>
